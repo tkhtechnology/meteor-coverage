@@ -19,7 +19,7 @@ const dependencies = {
 Package.onUse(function (api) {
   api.versionsFrom(['3.0']);
 
-  api.use(['ecmascript', 'webapp', 'http@1.0.0 || 2.0.0']);
+  api.use(['ecmascript', 'webapp', 'http@1.0.0 || 2.0.0 || 3.0.0']);
   // Add datasets
   api.addAssets('conf/default-coverage.json', 'server');
 
