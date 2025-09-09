@@ -1,8 +1,8 @@
 Package.describe({
-  name: 'lmieulet:meteor-coverage',
-  version: '5.0.0',
+  name: 'cctech:meteor-coverage',
+  version: '5.0.1-dev.1',
   summary: 'Server and client coverage for Meteor',
-  git: 'https://github.com/serut/meteor-coverage',
+  git: 'https://github.com/tkhtechnology/meteor-coverage',
   documentation: 'README.md',
   debugOnly: true // this package is not included on prod
 });
