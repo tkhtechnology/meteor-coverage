@@ -1,8 +1,8 @@
 Package.describe({
-  name: 'lmieulet:meteor-coverage',
-  version: '5.0.0',
+  name: 'cctech:meteor-coverage',
+  version: '5.0.1-rc.1',
   summary: 'Server and client coverage for Meteor',
-  git: 'https://github.com/serut/meteor-coverage',
+  git: 'https://github.com/tkhtechnology/meteor-coverage',
   documentation: 'README.md',
   debugOnly: true // this package is not included on prod
 });
@@ -48,7 +48,7 @@ Package.onTest(function (api) {
   });
   api.use('ecmascript');
   api.use('lmieulet:meteor-legacy-coverage@0.4.0', 'server');
-  api.use(['lmieulet:meteor-coverage@5.0.0']);
+  api.use(['cctech:meteor-coverage@5.0.1']);
   api.use(['meteortesting:mocha@3.0.0']);
   // New meteor 12/2018 unknown issue
   api.addFiles(['client/methods.e2e.tests.js', 'client/methods.unit.tests.js', 'client/client.instrumentation.tests.js'], 'client');

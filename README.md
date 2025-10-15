@@ -63,7 +63,7 @@ Ensure you use at least Meteor version `v1.8`. If you are using Typescript, jump
 Then, run the following  :
 
 ```txt
-meteor add lmieulet:meteor-coverage meteortesting:mocha
+meteor add cctech:meteor-coverage meteortesting:mocha
 meteor npm init # If the package.json file does not exist
 meteor npm install --save-dev babel-plugin-istanbul
 ```
@@ -131,7 +131,7 @@ In a Meteor package, you need to add inside the `package.js` file the following 
 ```js
 [...]
 Package.onTest(function (api) {
-    api.use(['lmieulet:meteor-legacy-coverage@0.4.0', 'lmieulet:meteor-coverage@5.0.0','meteortesting:mocha@3.0.0']);
+    api.use(['lmieulet:meteor-legacy-coverage@0.4.0', 'cctech:meteor-coverage@5.0.1','meteortesting:mocha@3.0.0']);
     [...]
 });
 ```
@@ -274,7 +274,7 @@ Details :
 ## My files are missing from my app coverage report
 
 If you have **internal packages** inside your app and you want to get their **server side** coverage. Open the
-file `.meteor/packages` and move the line `lmieulet:meteor-coverage` to be above these packages.
+file `.meteor/packages` and move the line `cctech:meteor-coverage` to be above these packages.
 
 ## Meteor ignored folders and files
 

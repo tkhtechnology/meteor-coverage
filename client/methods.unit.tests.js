@@ -2,7 +2,7 @@ import { HTTP } from 'meteor/http';
 import chai from 'chai';
 import sinon from 'sinon';
 import sinonChai from 'sinon-chai';
-import Meteor from 'meteor/lmieulet:meteor-coverage';
+import Meteor from 'meteor/cctech:meteor-coverage';
 const {expect, assert} = chai;
 chai.use(sinonChai);
 
