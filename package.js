@@ -1,6 +1,6 @@
 Package.describe({
   name: 'cctech:meteor-coverage',
-  version: '5.0.1',
+  version: '5.0.1-rc.1',
   summary: 'Server and client coverage for Meteor',
   git: 'https://github.com/serut/meteor-coverage',
   documentation: 'README.md',
