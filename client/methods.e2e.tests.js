@@ -1,4 +1,4 @@
-import Meteor from 'meteor/lmieulet:meteor-coverage';
+import Meteor from 'meteor/cctech:meteor-coverage';
 import chai from 'chai';
 const {assert, expect, should} = chai;
 var _should = should();

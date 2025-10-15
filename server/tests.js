@@ -1,5 +1,5 @@
 import {assert} from 'chai';
-import meteorCoverageApi from 'meteor/lmieulet:meteor-coverage';
+import meteorCoverageApi from 'meteor/cctech:meteor-coverage';
 
 const CoverageData = meteorCoverageApi.CoverageData;
 const Router = meteorCoverageApi.Router;

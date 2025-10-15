@@ -1,6 +1,6 @@
 {
   "include": [
     "**/packages/lmieulet_meteor-coverage.js",
-    "**/lmieulet:meteor-coverage/**"
+    "**/cctech:meteor-coverage/**"
   ]
 }

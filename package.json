@@ -29,7 +29,7 @@
     "start": "meteor npm run lint:fix & meteor npm run test:watch",
     "lint": "eslint .",
     "lint:fix": "eslint --fix .",
-    "publish": "METEOR_FORCE_PORTABLE=1 meteor publish",
+    "publish": "METEOR_FORCE_PORTABLE=1 meteor publish --create",
     "todobeforepublish": "rm -rf .npm/ node_modules/ meteor-legacy-coverage/ .npm/ .vscode/ .circleci/ .github/ someapp/ .travis.yml .versions .eslint*"
   },
   "repository": {
